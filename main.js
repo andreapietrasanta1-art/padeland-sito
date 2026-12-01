@@ -108,6 +108,7 @@ window.addEventListener('DOMContentLoaded', () => {
       <div class="promo-actions">
         <a href="tel:3515749296" class="promo-btn promo-btn-phone">Chiama 351 574 9296</a>
         <a href="https://app.playtomic.com/tournaments/b146290d-3f80-4524-9b76-7422bfa9be40?utm_source=manager" target="_blank" class="promo-btn promo-btn-playtomic">Prenota su Playtomic livello 1,5-3</a>
+        <a href="https://app.playtomic.com/tournaments/f98c171d-4ebe-49f1-a6be-f34a6c798271?utm_source=manager" target="_blank" class="promo-btn promo-btn-playtomic">Prenota Men's Macron Cup</a>
       </div>
     </div>
   `;
